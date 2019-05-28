@@ -8,6 +8,7 @@ This wiki page will provide the required information for installing the prerequi
 - [Installing Prerequisites on MacOS](#installing-prerequisites-on-macos)
 - [Installing Prerequisites on Linux](#installing-prerequisites-on-linux)
 - [Setting Up Android Studio](#setting-up-android-studio)
+- [Getting Started](#getting-started)
 - [More information](#more-information)
 
 ## Android Development Prerequisites
@@ -106,6 +107,15 @@ The following is a quick guide for setting up Android Studio.
         2. Go into the developer settings that have now appeared in the phones settings.
         3. Make sure that 'USB Debugging' is enabled.
         4. Plug your phone into your computer and do what the phone/computer says.
+
+## Getting started
+
+To run this application:
+- Clone [this repository](https://github.com/rahulberry/HealthApp/) and navigate into the the directory using the terminal or command prompt. 
+- Run the command `npm install` (or `yarn` if using yarn) to install the necessary packages.
+- Run the command `react-native run-android` or `react-native run-ios` to launch the app. Make sure that a device with USB debugging is connected or that a [device emulator is running](https://developer.android.com/studio/run/managing-avds.html#viewing).
+
+To make changes to application, open up your prefered text editor and start modifying files. Information on file structure and how the application is structured can be found on other pages in the wiki.
 
 ## More information
 
