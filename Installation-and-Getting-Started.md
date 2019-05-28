@@ -1,6 +1,7 @@
-# Contents
+This wiki page will provide the required information for installing the prerequisites needed for developing using react native. This page will provide the installation information needed to install packages using [Node.js](https://nodejs.org/en/) or [Yarn](https://yarnpkg.com/en/docs/install#windows-stable). Along with this, it will have information on how to install [react native](https://github.com/facebook/react-native). 
 
-- [Prerequisites](#prerequisites)
+## Contents
+
 - [Android Development Prerequisites](#android-development-prerequisites)
 - [iOS Development Prerequisites](#ios-development-prerequisites)
 - [Installing Prerequisites on Windows](#installing-prerequisites-on-windows)
@@ -9,17 +10,7 @@
 - [Setting Up Android Studio](#setting-up-android-studio)
 - [More information](#more-information)
 
-# Prerequisits
-
-In order to install packages [Node.js](https://nodejs.org/en/) is required. 
-
-Alternatively, [Yarn](https://yarnpkg.com/en/docs/install#windows-stable) can be used for package installation.
-
-This application requires [react native](https://github.com/facebook/react-native) to be installed. 
-
-On windows, python2 is required.
-
-# Android Development Prerequisites
+## Android Development Prerequisites
 
 Android development requires [Java Development Kit](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html) to be installed.
 
@@ -29,11 +20,13 @@ An android virtual device or a hardware device set up with USB debugging is requ
 
 The easiest way to install the android SDK as well as create an android virtual device is to install [Android Studio](https://developer.android.com/studio) and use the SDK manager and AVD manger that is included in that.
 
-# iOS Develoment Prerequisites 
+## iOS Develoment Prerequisites 
 
 Developing for iOS requires [XCode](https://developer.apple.com/xcode/) and macOS.
 
-# Installing Prerequisites on Windows
+## Installing Prerequisites on Windows
+
+On windows, python2 is required.
 
 The following is a quick way to get set up with React Native development on windows using [Chocolatey](https://chocolatey.org/):
 
@@ -49,7 +42,7 @@ The following is a quick way to get set up with React Native development on wind
 5. Download and install [Android Studio](https://developer.android.com/studio).
 
 
-# Installing Prerequisites on MacOS
+## Installing Prerequisites on MacOS
 
 The following is a quick way to get set up with React Native development on windows using [Homebrew](https://brew.sh/):
 
@@ -68,7 +61,7 @@ The following is a quick way to get set up with React Native development on wind
 7. If developing for iOS, install the command line tools for XCode:
     * Open Xcode, then choose "Preferences..." from the Xcode menu. Go to the Locations panel and install the tools by selecting the most recent version in the Command Line Tools dropdown.
 
-# Installing Prerequisites on Linux
+## Installing Prerequisites on Linux
 
 The following is a quick guide for setting up react native in Linux. Since linux distributions come with different package managers, the steps may be different depending on your distribution of linux.
 
@@ -79,7 +72,7 @@ The following is a quick guide for setting up react native in Linux. Since linux
 4. Download and install [Android Studio](https://developer.android.com/studio).
 5. Follow the [Watchman installation guide](https://facebook.github.io/watchman/docs/install.html#buildinstall) to compile and install Watchman from source.
 
-# Setting Up Android Studio
+## Setting Up Android Studio
 
 The following is a quick guide for setting up Android Studio.
 
@@ -114,7 +107,7 @@ The following is a quick guide for setting up Android Studio.
         3. Make sure that 'USB Debugging' is enabled.
         4. Plug your phone into your computer and do what the phone/computer says.
 
-# More information
+## More information
 
 More information on installation can be found in the [react native documentation](https://facebook.github.io/react-native/docs/getting-started.html).
 
