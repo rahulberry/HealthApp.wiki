@@ -1,4 +1,4 @@
-This wiki page will provide the required information for installing the prerequisites needed for developing using react native. This page will provide the installation information needed to install packages using [Node.js](https://nodejs.org/en/) or [Yarn](https://yarnpkg.com/en/docs/install#windows-stable). Along with this, it will have information on how to install [react native](https://github.com/facebook/react-native). 
+This wiki page will provide the required information for installing the prerequisites programs needed for developing Android and iOS applications using react native on Windows, MacOS, and Linux. Along with these guides is a short section on how to get started with the Orbis app.
 
 ## Contents
 
@@ -8,7 +8,7 @@ This wiki page will provide the required information for installing the prerequi
 - [Installing Prerequisites on MacOS](#installing-prerequisites-on-macos)
 - [Installing Prerequisites on Linux](#installing-prerequisites-on-linux)
 - [Setting Up Android Studio](#setting-up-android-studio)
-- [Getting Started](#getting-started)
+- [Getting Started with the Orbis App](#getting-started-with-the-orbis-app)
 - [More information](#more-information)
 
 ## Android Development Prerequisites
@@ -108,7 +108,7 @@ The following is a quick guide for setting up Android Studio.
         3. Make sure that 'USB Debugging' is enabled.
         4. Plug your phone into your computer and do what the phone/computer says.
 
-## Getting started
+## Getting Started with the Orbis App
 
 To run this application:
 - Clone [this repository](https://github.com/rahulberry/HealthApp/) and navigate into the the directory using the terminal or command prompt. 
