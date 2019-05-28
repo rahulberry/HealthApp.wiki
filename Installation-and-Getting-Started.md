@@ -48,7 +48,7 @@ The following is a quick way to get set up with React Native development on wind
 The following is a quick way to get set up with React Native development on windows using [Homebrew](https://brew.sh/):
 
 1. Install Homebrew.
-    * Run the following command in the terminal: ``/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```.
+    * Run the following command in the terminal: ```/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```.
 2. Use homebrew to install NodeJS and [Watchman](https://facebook.github.io/watchman/)
     * Run the following commands in the command prompt as admin: ```brew install node``` and ```brew install watchman```. Make sure that Node is version 8.3 or newer.
 3. Use npm (included in Node) to install the React Native CLI.
