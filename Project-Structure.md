@@ -11,7 +11,6 @@ This page contains the information related to the structure of the application c
     - [```auth_components```](#authcomponents)
     - [```PractitionerNav```](#practitionernav)
     - [```PatientNav```](#patientnav)
-- [Links to packages that are used in the Orbis Health App](#links-to-packages-that-are-used-in-the-orbis-health-app)
 - [More information](#more-information)
 
 ## Structure of the Project
@@ -90,14 +89,6 @@ The four javascript files in the ```PractitionerNav``` directory are:
 - ```EventsDoctor.js```: This file contains the page that is used to create a list of all the groups. It allows the health practitioner to view statistics and event information for each of the groups.
 - ```Fire.js```: This file contains all the functions that are used in for accessing and modifying the Firebase that is used to store patient information and messaging.
 - ```PatientList.js```: This file contains the list of patients for the health practitioner to use.
-
-
-#### ```PatientNav```
-
-
-
-## Links to packages that are used in the Orbis Health App
-
 
 
 ## More information
